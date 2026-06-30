@@ -1,1 +1,0 @@
-Coloca tu canción como assets/reina-pepiada.mp3 para que aparezca en el reproductor.
